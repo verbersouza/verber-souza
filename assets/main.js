@@ -58,3 +58,21 @@
     tick();
   }
 })();
+
+/* Copiar e-mail (com alternativa para navegadores sem Clipboard API) */
+(function () {
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var t = b.dataset.copy, old = b.textContent;
+      var done = function () { b.textContent = b.dataset.done; setTimeout(function () { b.textContent = old; }, 1800); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(t).then(done, function () { fallback(t); done(); });
+      } else { fallback(t); done(); }
+    });
+  });
+  function fallback(t) {
+    var ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(ta);
+  }
+})();
