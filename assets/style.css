@@ -117,11 +117,19 @@ h2 { font-size: 64px; font-weight: 800; letter-spacing: -0.04em; line-height: 1;
 .article h3 { order: 1; font-size: 22px; line-height: 1.2; font-weight: 700; letter-spacing: -0.015em; text-wrap: pretty; }
 .article h3 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
 .more { align-self: flex-start; border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 14px 22px; font-weight: 600; font-size: 15px; }
-.area { border-radius: 18px; padding: 28px; min-height: 200px; display: flex; flex-direction: column; gap: 8px; }
-.areas .card:last-child:nth-child(3n+1) { grid-column: 1 / -1; min-height: 0; }
-.area h3 { font-size: 24px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; }
-.area p { font-size: 15px; line-height: 1.5; color: var(--muted); }
-.areas .area:last-child:nth-child(3n + 1) { grid-column: 1 / -1; min-height: 140px; }
+
+.frentes { align-items: stretch; }
+.frente { border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 20px; }
+.frente h3 { font-size: 28px; line-height: 1.1; font-weight: 800; letter-spacing: -0.03em; }
+.frente .lead { font-size: 16px; line-height: 1.5; }
+.works { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.works li { font-size: 14px; line-height: 1.4; padding: 10px 0; border-top: 1px solid var(--line); color: var(--muted); }
+.works li:last-child { border-bottom: 1px solid var(--line); }
+.example { margin-top: auto; padding-top: 20px; border-top: 1px dashed var(--line); display: flex; flex-direction: column; gap: 8px; }
+.example-tag { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.example p { font-size: 15px; line-height: 1.5; }
+
+@media (max-width: 1100px) { .frentes { grid-template-columns: minmax(0, 1fr); } }
 
 /* Rodapé */
 .foot { padding: 0 16px 16px; }
@@ -174,10 +182,8 @@ h2 { font-size: 64px; font-weight: 800; letter-spacing: -0.04em; line-height: 1;
   .article { border-radius: 16px; padding: 18px; min-height: 0; }
   .meta { font-size: 11px; }
   .article h3 { font-size: 17px; line-height: 1.25; }
-  .areas .area:last-child:nth-child(3n + 1) { grid-column: auto; min-height: 0; }
-  .areas .card:last-child:nth-child(3n+1) { grid-column: auto; }
-  .area { border-radius: 16px; padding: 20px; min-height: 0; }
-  .area h3 { font-size: 19px; line-height: 1.2; }
+  .frente { border-radius: 16px; padding: 22px; gap: 16px; }
+  .frente h3 { font-size: 22px; }
   .foot { display: block; padding: 0 12px 12px; }
   .foot-card { padding: 36px 20px 24px; border-radius: 20px; gap: 28px; }
   .motto { font-size: 12px; line-height: 1.6; }
