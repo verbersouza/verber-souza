@@ -20,7 +20,6 @@
     const typeEl = document.querySelector('[data-type]');
     if (typeEl) {
       const full = typeEl.textContent ?? '';
-      typeEl.style.minHeight = typeEl.offsetHeight + 'px';
       typeEl.textContent = '';
       let i = 0;
       const timer = setInterval(() => {
