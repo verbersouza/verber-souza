@@ -236,8 +236,7 @@ h2 { font-size: 64px; font-weight: 800; letter-spacing: -0.04em; line-height: 1;
 
 /* Demonstração "Do pedido à entrega" (pedido, organização, entrega) */
 #pedido .sec-body { padding-top: 56px; padding-bottom: 72px; gap: 0; }
-.dm-head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; }
-.dm-kicker { font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em; color: var(--muted); }
+.dm-head { margin-bottom: 28px; }
 #pedido h2 { font-size: 40px; line-height: 1.05; letter-spacing: -0.035em; }
 .dm-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
 .dm-tabs button { font: inherit; font-size: 14px; font-weight: 600; padding: 10px 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: inherit; cursor: pointer; }
@@ -253,7 +252,6 @@ h2 { font-size: 64px; font-weight: 800; letter-spacing: -0.04em; line-height: 1;
 .dm-ok { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15px; font-weight: 500; }
 .dm-ok li::before { content: "✓"; font-family: var(--mono); margin-right: 10px; background: var(--accent); color: #111; border-radius: 4px; padding: 0 4px; }
 .dm-arr { display: grid; place-items: center; font-family: var(--mono); font-size: 20px; color: var(--muted); }
-.dm-note { font-family: var(--mono); font-size: 12px; line-height: 1.4; color: var(--muted); margin: 14px 0 0; }
 @media (max-width: 1100px) {
   .dm { grid-template-columns: minmax(0, 1fr); }
   .dm-arr { transform: rotate(90deg); padding: 2px 0; }
@@ -262,3 +260,8 @@ h2 { font-size: 64px; font-weight: 800; letter-spacing: -0.04em; line-height: 1;
   #pedido .sec-body { padding-top: 40px; padding-bottom: 48px; }
   #pedido h2 { font-size: 30px; }
 }
+
+/* Ilustrações dentro dos cartões (contrato, resumo, entrega) */
+.dm-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.dm-art { color: var(--ink); display: block; }
+.dm-art svg { width: 64px; height: 64px; display: block; }
