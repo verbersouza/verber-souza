@@ -223,3 +223,12 @@ h2 { font-size: 64px; font-weight: 800; letter-spacing: -0.04em; line-height: 1;
 .mail-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
 .mail-btn { font: inherit; font-size: 14px; font-weight: 600; padding: 10px 16px; border-radius: 999px; border: 1px solid var(--foot-muted); background: transparent; color: var(--foot-ink); cursor: pointer; text-decoration: none; }
 .mail-btn:hover { opacity: 0.7; }
+
+/* Abertura = primeira tela (desktop): foto e textos vão até a base da janela, com 24px de margem */
+@media (min-width: 901px) {
+  .hero-body { padding: 16px 0 24px; align-items: stretch; }
+  .hero-text { padding-top: 0; justify-content: space-between; gap: 20px; }
+  .hero-head { display: contents; }
+  .ctas { margin-top: 0; }
+  .photo { align-self: start; aspect-ratio: 4 / 5; max-height: calc(100svh - 129px); min-height: 380px; object-position: center top; }
+}
