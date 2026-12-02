@@ -230,5 +230,6 @@ h2 { font-size: 64px; font-weight: 800; letter-spacing: -0.04em; line-height: 1;
   .hero-text { padding-top: 0; justify-content: space-between; gap: 20px; }
   .hero-head { display: contents; }
   .ctas { margin-top: 0; }
+  .hero h1 { transform: translateY(48px); }   /* opção 3 aprovada: só o título desce */
   .photo { align-self: start; aspect-ratio: 4 / 5; max-height: calc(100svh - 129px); min-height: 380px; object-position: center top; }
 }
