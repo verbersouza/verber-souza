@@ -94,7 +94,7 @@ h1 { font-size: clamp(36px, 4.7vw, 70px); line-height: 1.02; font-weight: 800; l
 .btn { padding: 16px 24px; border-radius: 999px; font-weight: 600; font-size: 16px; }
 .btn-solid { background: var(--ink); color: var(--bg); }
 .btn-ghost { background: var(--card); border: 1px solid var(--line); }
-.photo { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; object-position: center 6%; border-radius: 20px; border: 1px solid var(--line); background: var(--card); }
+.photo { width: 100%; aspect-ratio: 10 / 11; object-fit: cover; object-position: center top; border-radius: 20px; border: 1px solid var(--line); background: var(--card); }
 
 /* Faixa de credenciais */
 .marquee-wrap { position: relative; padding-bottom: 72px; }
