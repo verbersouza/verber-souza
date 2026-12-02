@@ -75,3 +75,14 @@
     try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(ta);
   }
 })();
+
+/* Abas da demonstração "Do pedido à entrega" */
+(function () {
+  var tabs = document.querySelectorAll('.dm-tabs button');
+  tabs.forEach(function (b) {
+    b.addEventListener('click', function () {
+      tabs.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      document.querySelectorAll('.dm[data-i]').forEach(function (d) { d.hidden = d.dataset.i !== b.dataset.t; });
+    });
+  });
+})();
