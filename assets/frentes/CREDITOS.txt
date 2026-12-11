@@ -1,0 +1,9 @@
+Fotografias do Unsplash (Unsplash License: uso comercial gratuito, sem atribuição obrigatória). Convertidas para tons de cinza.
+01-ativos-digitais.jpg      kimny             https://unsplash.com/photos/cDbvZjq1US8
+02-contratos-tecnologia.jpg Andres Vera       https://unsplash.com/photos/OJbjBsNIwjk  (recortada: só caneta e folhas)
+03-impacto.jpg              Boglarka Caup     https://unsplash.com/photos/aUMnRto5cp0
+
+Capas de publicações (Unsplash License; recortadas em 800x400, em cores):
+articles/liga-colaborativa-superintelligence-for-territories.jpg  USGS           https://unsplash.com/photos/Rx4WJfynHDo
+articles/tokeniza-o-de-ativos-reais-rwa-em-2025.jpg              Peter Nguyen   https://unsplash.com/photos/fsgyO8vF7do
+

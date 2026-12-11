@@ -263,3 +263,37 @@ h2 { font-size: 64px; font-weight: 800; letter-spacing: -0.04em; line-height: 1;
   .fr-tab { padding: 12px 0; }
 }
 @media (prefers-reduced-motion: reduce) { .fr-panel.on { animation: none; } }
+
+
+/* ===== PRÉVIA: faixa de publicações + rodapé compacto ===== */
+.pubs { gap: 24px; padding-bottom: 56px; }
+.pubs-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; }
+.pubs-head h2 { font-size: clamp(30px, 3.4vw, 44px); }
+.pubs-ctrl { display: flex; align-items: center; gap: 8px; }
+.pubs-all { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; border-bottom: 1px solid currentColor; margin-right: 10px; padding-bottom: 2px; }
+.pubs-btn { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--card); color: var(--ink); font-size: 16px; cursor: pointer; }
+.pubs-btn:hover { border-color: var(--ink); }
+.pubs-row { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 4px; }
+.pubs-row::-webkit-scrollbar { display: none; }
+.pubs-row .article { flex: 0 0 clamp(240px, 22.4vw, 290px); scroll-snap-align: start; gap: 12px; display: flex; flex-direction: column; grid-template-columns: none; }
+.pubs-row .article .article-body { gap: 8px; padding: 0 8px 8px; }
+.pubs-row .article h3 { font-size: 17px; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+@media (min-width: 901px) {
+  .foot-card { padding: 26px 32px 18px; gap: 14px; border-radius: 20px; }
+  .foot-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 24px; row-gap: 6px; align-items: center; }
+  .foot-top .motto { grid-column: 1; grid-row: 1; font-size: 12px; }
+  .foot-top .mail { grid-column: 1; grid-row: 2; font-size: clamp(24px, 2.8vw, 38px); }
+  .foot-top .mail-actions { grid-column: 2; grid-row: 1 / span 2; margin: 0; align-self: center; }
+  .mail-btn { padding: 8px 14px; font-size: 13px; }
+  .foot-bottom { padding-top: 14px; font-size: 13px; gap: 16px; }
+}
+
+
+/* ===== PRÉVIA: fotos nas frentes (variante A, foto preenchendo o fundo) ===== */
+.fr-panel { position: relative; isolation: isolate; --ink: #f2f2ee; --muted: #c9c9c2; --line: rgba(255,255,255,.22); color: #f2f2ee; }
+.fr-panel::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(8,8,8,.9) 0%, rgba(8,8,8,.72) 48%, rgba(8,8,8,.45) 100%), var(--img) var(--pos, center) / cover no-repeat; }
+.fr-btn:hover { color: #0e0e0d; }
+@media (max-width: 900px) { .fr-panel::before { background: linear-gradient(180deg, rgba(8,8,8,.82), rgba(8,8,8,.9)), var(--img) var(--pos, center) / cover no-repeat; } }
+#atuacao .fr-panel:nth-of-type(1) { --img: url(frentes/01-ativos-digitais.jpg); }
+#atuacao .fr-panel:nth-of-type(2) { --img: url(frentes/02-contratos-tecnologia.jpg); --pos: 55% 50%; }
+#atuacao .fr-panel:nth-of-type(3) { --img: url(frentes/03-impacto.jpg); }
