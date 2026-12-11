@@ -86,3 +86,21 @@
     });
   });
 })();
+
+/* Vídeo decorativo: só carrega e toca quando entra na tela; respeita "reduzir movimento" e economia de dados */
+(function () {
+  var v = document.querySelector('.vband video');
+  if (!v) return;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var saver = navigator.connection && navigator.connection.saveData;
+  if (reduce || saver || !('IntersectionObserver' in window)) return;   // fica só a capa
+  var loaded = false;
+  new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        if (!loaded) { v.src = v.dataset.src; loaded = true; }
+        var p = v.play(); if (p && p.catch) p.catch(function () {});
+      } else if (loaded) { v.pause(); }
+    });
+  }, { threshold: 0.25 }).observe(v);
+})();

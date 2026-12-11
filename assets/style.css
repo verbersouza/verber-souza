@@ -265,3 +265,11 @@ h2 { font-size: 64px; font-weight: 800; letter-spacing: -0.04em; line-height: 1;
 .dm-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
 .dm-art { color: var(--ink); display: block; }
 .dm-art svg { width: 64px; height: 64px; display: block; }
+
+/* Faixa de vídeo (decorativa) entre a abertura e "Do pedido à entrega" */
+#video .sec-body { padding-top: 8px; padding-bottom: 0; gap: 0; }
+.vband { border-radius: 20px; overflow: hidden; aspect-ratio: 2.4 / 1; background: #000; border: 1px solid var(--line); }
+.vband video { width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; display: block; }
+@media (max-width: 900px) {
+  .vband { aspect-ratio: 1.3 / 1; border-radius: 16px; }
+}
