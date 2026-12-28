@@ -297,3 +297,11 @@ h2 { font-size: 64px; font-weight: 800; letter-spacing: -0.04em; line-height: 1;
 #atuacao .fr-panel:nth-of-type(1) { --img: url(frentes/01-ativos-digitais.jpg); }
 #atuacao .fr-panel:nth-of-type(2) { --img: url(frentes/02-contratos-tecnologia.jpg); --pos: 55% 50%; }
 #atuacao .fr-panel:nth-of-type(3) { --img: url(frentes/03-impacto.jpg); }
+
+/* Página de texto (Legal Engineering) */
+.prose { max-width: 70ch; display: flex; flex-direction: column; gap: 18px; font-size: 18px; line-height: 1.65; }
+.prose .lede { font-size: 22px; line-height: 1.5; font-weight: 500; }
+.prose h2 { font-size: 24px; letter-spacing: -0.02em; margin-top: 18px; }
+.prose a { text-decoration: underline; text-underline-offset: 3px; }
+.prose .src { padding-left: 1.2em; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5; }
+@media (max-width: 720px) { .prose { font-size: 16px; } .prose .lede { font-size: 19px; } .prose h2 { font-size: 21px; } }
